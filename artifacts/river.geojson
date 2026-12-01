@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Brahmaputra River Channel (Guwahati)",
+        "source": "SYNTHETIC_DEMO_SIMPLIFIED"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.68,
+              26.158
+            ],
+            [
+              91.705,
+              26.163
+            ],
+            [
+              91.735,
+              26.169
+            ],
+            [
+              91.765,
+              26.174
+            ],
+            [
+              91.79,
+              26.178
+            ],
+            [
+              91.79,
+              26.162
+            ],
+            [
+              91.765,
+              26.157
+            ],
+            [
+              91.735,
+              26.151
+            ],
+            [
+              91.705,
+              26.146
+            ],
+            [
+              91.68,
+              26.142
+            ],
+            [
+              91.68,
+              26.158
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

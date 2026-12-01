@@ -1,0 +1,141 @@
+[
+  {
+    "agent_id": "image_interpretation",
+    "agent_name": "Image Interpretation Agent",
+    "stage": "IMAGE INTERPRETATION",
+    "state": "COMPLETED",
+    "current_operation": "Completed",
+    "steps": [
+      "Reading UAV detection records",
+      "Aggregating person/vehicle/building counts",
+      "Validating detection claims"
+    ],
+    "started_at": "2026-12-01T05:59:46.603145+00:00",
+    "completed_at": "2026-12-01T05:59:46.603812+00:00",
+    "duration_ms": 0.62,
+    "input_summary": "artifacts/detections.json",
+    "output_summary": "36 detections (18 person, 12 vehicle, 6 building)",
+    "claims_verified": 2,
+    "claims_total": 2,
+    "error": null
+  },
+  {
+    "agent_id": "flood_assessment",
+    "agent_name": "Flood Assessment Agent",
+    "stage": "FLOOD ASSESSMENT",
+    "state": "COMPLETED",
+    "current_operation": "Completed",
+    "steps": [
+      "Loading flood mask polygons",
+      "Checking SAR vs NDWI agreement IoU",
+      "Calculating flooded area km2"
+    ],
+    "started_at": "2026-12-01T05:59:46.603873+00:00",
+    "completed_at": "2026-12-01T05:59:46.604170+00:00",
+    "duration_ms": 0.29,
+    "input_summary": "artifacts/flood_mask.geojson, flood_stats.json",
+    "output_summary": "3.1925 km2 flooded (1 polygons, SAR/NDWI IoU=0.848)",
+    "claims_verified": 2,
+    "claims_total": 2,
+    "error": null
+  },
+  {
+    "agent_id": "damage_assessment",
+    "agent_name": "Damage Assessment Agent",
+    "stage": "DAMAGE ASSESSMENT",
+    "state": "COMPLETED",
+    "current_operation": "Completed",
+    "steps": [
+      "Intersecting buildings with flood footprint",
+      "Computing per-sector damage severity"
+    ],
+    "started_at": "2026-12-01T05:59:46.604208+00:00",
+    "completed_at": "2026-12-01T05:59:46.604398+00:00",
+    "duration_ms": 0.18,
+    "input_summary": "zones building footprints + flood mask",
+    "output_summary": "8 damaged buildings across 5 sectors",
+    "claims_verified": 1,
+    "claims_total": 1,
+    "error": null
+  },
+  {
+    "agent_id": "geospatial_analysis",
+    "agent_name": "Geospatial Analysis Agent",
+    "stage": "GEOSPATIAL ANALYSIS",
+    "state": "COMPLETED",
+    "current_operation": "Completed",
+    "steps": [
+      "Loading GDAL-free road graph",
+      "Identifying flood-blocked edges",
+      "Evaluating sector accessibility"
+    ],
+    "started_at": "2026-12-01T05:59:46.604430+00:00",
+    "completed_at": "2026-12-01T05:59:46.605417+00:00",
+    "duration_ms": 0.98,
+    "input_summary": "artifacts/road_graph.json, zones.json",
+    "output_summary": "8 open roads, 6 flood-blocked roads",
+    "claims_verified": 6,
+    "claims_total": 6,
+    "error": null
+  },
+  {
+    "agent_id": "priority_assessment",
+    "agent_name": "Priority Assessment Agent",
+    "stage": "PRIORITY ASSESSMENT",
+    "state": "COMPLETED",
+    "current_operation": "Completed",
+    "steps": [
+      "Normalizing exposed population",
+      "Combining damage, flood & inaccessibility",
+      "Ranking affected sectors"
+    ],
+    "started_at": "2026-12-01T05:59:46.605457+00:00",
+    "completed_at": "2026-12-01T05:59:46.606262+00:00",
+    "duration_ms": 0.8,
+    "input_summary": "0.35 POP + 0.25 DMG + 0.20 FLD + 0.20 INACC",
+    "output_summary": "Ranked 6 sectors; highest priority: Sector 2",
+    "claims_verified": 6,
+    "claims_total": 6,
+    "error": null
+  },
+  {
+    "agent_id": "resource_planning",
+    "agent_name": "Resource Planning Agent",
+    "stage": "RESOURCE PLANNING",
+    "state": "COMPLETED",
+    "current_operation": "Completed",
+    "steps": [
+      "Reading depot inventory limits",
+      "Assigning units greedily by priority",
+      "Computing unblocked shortest routes & ETAs"
+    ],
+    "started_at": "2026-12-01T05:59:46.606297+00:00",
+    "completed_at": "2026-12-01T05:59:46.609455+00:00",
+    "duration_ms": 3.15,
+    "input_summary": "data/resources.json + road_graph.json",
+    "output_summary": "Recommended 15 allocations & 15 safe routes (decision support)",
+    "claims_verified": 19,
+    "claims_total": 19,
+    "error": null
+  },
+  {
+    "agent_id": "verification",
+    "agent_name": "Verification Agent",
+    "stage": "VERIFICATION",
+    "state": "COMPLETED",
+    "current_operation": "Completed",
+    "steps": [
+      "Verifying counts against raw tool outputs",
+      "Confirming allocations <= inventory",
+      "Checking zero blocked edges on all routes"
+    ],
+    "started_at": "2026-12-01T05:59:46.609495+00:00",
+    "completed_at": "2026-12-01T05:59:46.609509+00:00",
+    "duration_ms": 0.0,
+    "input_summary": "19 structured claims",
+    "output_summary": "VERIFIED: Claims Verified 19/19",
+    "claims_verified": 19,
+    "claims_total": 19,
+    "error": null
+  }
+]

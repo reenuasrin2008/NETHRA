@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: dra-flood-ops
+    runtime: python
+    pythonVersion: "3.11.9"
+    plan: free
+    buildCommand: |
+      pip install --upgrade pip
+      pip install -r requirements-runtime.txt
+      pip install --no-deps -e .
+      cd web && npm ci && npm run build
+    startCommand: uvicorn dra.api.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: DRA_ARTIFACTS_DIR
+        value: artifacts
+      - key: DRA_WEB_DIST_DIR
+        value: web/dist
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: ALLOWED_ORIGINS
+        value: "*"

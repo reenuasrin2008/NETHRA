@@ -1,0 +1,8 @@
+# Lightweight runtime dependencies auto-installed by Vercel Python Functions
+fastapi==0.111.0
+pydantic==2.8.2
+PyYAML==6.0.1
+shapely==2.0.4
+networkx==3.3
+numpy==1.26.4
+google-generativeai==0.7.2

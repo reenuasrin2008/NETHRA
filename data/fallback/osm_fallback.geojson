@@ -1,0 +1,37 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {"type": "Feature", "properties": {"feature_type": "road", "edge_id": "r_n1_n2", "name": "North Bypass West"}, "geometry": {"type": "LineString", "coordinates": [[91.6950, 26.1800], [91.7350, 26.1800]]}},
+    {"type": "Feature", "properties": {"feature_type": "road", "edge_id": "r_n2_n3", "name": "North Bypass East"}, "geometry": {"type": "LineString", "coordinates": [[91.7350, 26.1800], [91.7750, 26.1800]]}},
+    {"type": "Feature", "properties": {"feature_type": "road", "edge_id": "r_m1_m2", "name": "Brahmaputra Embankment West"}, "geometry": {"type": "LineString", "coordinates": [[91.6950, 26.1450], [91.7350, 26.1450]]}},
+    {"type": "Feature", "properties": {"feature_type": "road", "edge_id": "r_m2_m3", "name": "Brahmaputra Embankment East"}, "geometry": {"type": "LineString", "coordinates": [[91.7350, 26.1450], [91.7750, 26.1450]]}},
+    {"type": "Feature", "properties": {"feature_type": "road", "edge_id": "r_s1_s2", "name": "GS Road West"}, "geometry": {"type": "LineString", "coordinates": [[91.6950, 26.1150], [91.7350, 26.1150]]}},
+    {"type": "Feature", "properties": {"feature_type": "road", "edge_id": "r_s2_s3", "name": "GS Road East"}, "geometry": {"type": "LineString", "coordinates": [[91.7350, 26.1150], [91.7750, 26.1150]]}},
+    {"type": "Feature", "properties": {"feature_type": "road", "edge_id": "r_w_nm", "name": "Saraighat Link North"}, "geometry": {"type": "LineString", "coordinates": [[91.6950, 26.1800], [91.6950, 26.1450]]}},
+    {"type": "Feature", "properties": {"feature_type": "road", "edge_id": "r_w_ms", "name": "Saraighat Link South"}, "geometry": {"type": "LineString", "coordinates": [[91.6950, 26.1450], [91.6950, 26.1150]]}},
+    {"type": "Feature", "properties": {"feature_type": "road", "edge_id": "r_c_nm", "name": "Central River Crossing North"}, "geometry": {"type": "LineString", "coordinates": [[91.7350, 26.1800], [91.7350, 26.1450]]}},
+    {"type": "Feature", "properties": {"feature_type": "road", "edge_id": "r_c_ms", "name": "Central River Crossing South"}, "geometry": {"type": "LineString", "coordinates": [[91.7350, 26.1450], [91.7350, 26.1150]]}},
+    {"type": "Feature", "properties": {"feature_type": "road", "edge_id": "r_e_nm", "name": "Noonmati Arterial North"}, "geometry": {"type": "LineString", "coordinates": [[91.7750, 26.1800], [91.7750, 26.1450]]}},
+    {"type": "Feature", "properties": {"feature_type": "road", "edge_id": "r_e_ms", "name": "Noonmati Arterial South"}, "geometry": {"type": "LineString", "coordinates": [[91.7750, 26.1450], [91.7750, 26.1150]]}},
+    {"type": "Feature", "properties": {"feature_type": "road", "edge_id": "r_diag_nw", "name": "Amingaon Relief Spur"}, "geometry": {"type": "LineString", "coordinates": [[91.6950, 26.1800], [91.7350, 26.1450]]}},
+    {"type": "Feature", "properties": {"feature_type": "road", "edge_id": "r_diag_se", "name": "Dispur Relief Spur"}, "geometry": {"type": "LineString", "coordinates": [[91.7750, 26.1150], [91.7350, 26.1450]]}},
+
+    {"type": "Feature", "properties": {"feature_type": "facility", "facility_id": "fac_gmch", "name": "Guwahati Medical College Hospital", "kind": "hospital", "status": "ACTIVE"}, "geometry": {"type": "Point", "coordinates": [91.7680, 26.1540]}},
+    {"type": "Feature", "properties": {"feature_type": "facility", "facility_id": "fac_shelter_w", "name": "Jalukbari Flood Relief Shelter", "kind": "shelter", "status": "ACTIVE"}, "geometry": {"type": "Point", "coordinates": [91.6920, 26.1320]}},
+    {"type": "Feature", "properties": {"feature_type": "facility", "facility_id": "fac_fire_c", "name": "Pan Bazar Fire & Rescue Station", "kind": "fire_station", "status": "ACTIVE"}, "geometry": {"type": "Point", "coordinates": [91.7410, 26.1830]}},
+    {"type": "Feature", "properties": {"feature_type": "facility", "facility_id": "fac_shelter_e", "name": "Dispur Community Shelter", "kind": "shelter", "status": "ACTIVE"}, "geometry": {"type": "Point", "coordinates": [91.7810, 26.1220]}},
+
+    {"type": "Feature", "properties": {"feature_type": "building", "building_id": "b_01"}, "geometry": {"type": "Polygon", "coordinates": [[[91.696, 26.118], [91.698, 26.118], [91.698, 26.120], [91.696, 26.120], [91.696, 26.118]]]}},
+    {"type": "Feature", "properties": {"feature_type": "building", "building_id": "b_02"}, "geometry": {"type": "Polygon", "coordinates": [[[91.702, 26.122], [91.704, 26.122], [91.704, 26.124], [91.702, 26.124], [91.702, 26.122]]]}},
+    {"type": "Feature", "properties": {"feature_type": "building", "building_id": "b_03"}, "geometry": {"type": "Polygon", "coordinates": [[[91.725, 26.120], [91.727, 26.120], [91.727, 26.122], [91.725, 26.122], [91.725, 26.120]]]}},
+    {"type": "Feature", "properties": {"feature_type": "building", "building_id": "b_04"}, "geometry": {"type": "Polygon", "coordinates": [[[91.738, 26.128], [91.740, 26.128], [91.740, 26.130], [91.738, 26.130], [91.738, 26.128]]]}},
+    {"type": "Feature", "properties": {"feature_type": "building", "building_id": "b_05"}, "geometry": {"type": "Polygon", "coordinates": [[[91.762, 26.121], [91.764, 26.121], [91.764, 26.123], [91.762, 26.123], [91.762, 26.121]]]}},
+    {"type": "Feature", "properties": {"feature_type": "building", "building_id": "b_06"}, "geometry": {"type": "Polygon", "coordinates": [[[91.770, 26.131], [91.772, 26.131], [91.772, 26.133], [91.770, 26.133], [91.770, 26.131]]]}},
+    {"type": "Feature", "properties": {"feature_type": "building", "building_id": "b_07"}, "geometry": {"type": "Polygon", "coordinates": [[[91.697, 26.156], [91.699, 26.156], [91.699, 26.158], [91.697, 26.158], [91.697, 26.156]]]}},
+    {"type": "Feature", "properties": {"feature_type": "building", "building_id": "b_08"}, "geometry": {"type": "Polygon", "coordinates": [[[91.705, 26.166], [91.707, 26.166], [91.707, 26.168], [91.705, 26.168], [91.705, 26.166]]]}},
+    {"type": "Feature", "properties": {"feature_type": "building", "building_id": "b_09"}, "geometry": {"type": "Polygon", "coordinates": [[[91.728, 26.155], [91.730, 26.155], [91.730, 26.157], [91.728, 26.157], [91.728, 26.155]]]}},
+    {"type": "Feature", "properties": {"feature_type": "building", "building_id": "b_10"}, "geometry": {"type": "Polygon", "coordinates": [[[91.736, 26.162], [91.738, 26.162], [91.738, 26.164], [91.736, 26.164], [91.736, 26.162]]]}},
+    {"type": "Feature", "properties": {"feature_type": "building", "building_id": "b_11"}, "geometry": {"type": "Polygon", "coordinates": [[[91.760, 26.160], [91.762, 26.160], [91.762, 26.162], [91.760, 26.162], [91.760, 26.160]]]}},
+    {"type": "Feature", "properties": {"feature_type": "building", "building_id": "b_12"}, "geometry": {"type": "Polygon", "coordinates": [[[91.771, 26.171], [91.773, 26.171], [91.773, 26.173], [91.771, 26.173], [91.771, 26.171]]]}}
+  ]
+}

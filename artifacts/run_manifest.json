@@ -1,0 +1,19 @@
+{
+  "run_id": "dra-demo-20261201T055946Z",
+  "mode": "SYNTHETIC_DEMO",
+  "plan_status": "VERIFIED",
+  "detections_count": 36,
+  "provenance": {
+    "real": [
+      "georef_math",
+      "monte_carlo_10k",
+      "verifier_state_machine"
+    ],
+    "synthetic": [
+      "flight_metadata",
+      "resource_inventory",
+      "starter_demo_video",
+      "starter_demo_flood_mask"
+    ]
+  }
+}

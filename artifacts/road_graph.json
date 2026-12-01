@@ -1,0 +1,332 @@
+{
+  "source": "bundled_osm_fallback",
+  "nodes": [
+    {
+      "id": "n_91.6950_26.1800",
+      "lon": 91.695,
+      "lat": 26.18
+    },
+    {
+      "id": "n_91.7350_26.1800",
+      "lon": 91.735,
+      "lat": 26.18
+    },
+    {
+      "id": "n_91.7750_26.1800",
+      "lon": 91.775,
+      "lat": 26.18
+    },
+    {
+      "id": "n_91.6950_26.1450",
+      "lon": 91.695,
+      "lat": 26.145
+    },
+    {
+      "id": "n_91.7350_26.1450",
+      "lon": 91.735,
+      "lat": 26.145
+    },
+    {
+      "id": "n_91.7750_26.1450",
+      "lon": 91.775,
+      "lat": 26.145
+    },
+    {
+      "id": "n_91.6950_26.1150",
+      "lon": 91.695,
+      "lat": 26.115
+    },
+    {
+      "id": "n_91.7350_26.1150",
+      "lon": 91.735,
+      "lat": 26.115
+    },
+    {
+      "id": "n_91.7750_26.1150",
+      "lon": 91.775,
+      "lat": 26.115
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "r_n1_n2",
+      "u": "n_91.6950_26.1800",
+      "v": "n_91.7350_26.1800",
+      "name": "North Bypass West",
+      "length_m": 3991.51,
+      "blocked": false,
+      "flood_penalized": false,
+      "flood_overlap": 0.0,
+      "coordinates": [
+        [
+          91.695,
+          26.18
+        ],
+        [
+          91.735,
+          26.18
+        ]
+      ]
+    },
+    {
+      "edge_id": "r_n2_n3",
+      "u": "n_91.7350_26.1800",
+      "v": "n_91.7750_26.1800",
+      "name": "North Bypass East",
+      "length_m": 3991.51,
+      "blocked": false,
+      "flood_penalized": false,
+      "flood_overlap": 0.0,
+      "coordinates": [
+        [
+          91.735,
+          26.18
+        ],
+        [
+          91.775,
+          26.18
+        ]
+      ]
+    },
+    {
+      "edge_id": "r_m1_m2",
+      "u": "n_91.6950_26.1450",
+      "v": "n_91.7350_26.1450",
+      "name": "Brahmaputra Embankment West",
+      "length_m": 3992.71,
+      "blocked": true,
+      "flood_penalized": false,
+      "flood_overlap": 0.8594,
+      "coordinates": [
+        [
+          91.695,
+          26.145
+        ],
+        [
+          91.735,
+          26.145
+        ]
+      ]
+    },
+    {
+      "edge_id": "r_m2_m3",
+      "u": "n_91.7350_26.1450",
+      "v": "n_91.7750_26.1450",
+      "name": "Brahmaputra Embankment East",
+      "length_m": 3992.71,
+      "blocked": true,
+      "flood_penalized": false,
+      "flood_overlap": 0.7305,
+      "coordinates": [
+        [
+          91.735,
+          26.145
+        ],
+        [
+          91.775,
+          26.145
+        ]
+      ]
+    },
+    {
+      "edge_id": "r_s1_s2",
+      "u": "n_91.6950_26.1150",
+      "v": "n_91.7350_26.1150",
+      "name": "GS Road West",
+      "length_m": 3993.73,
+      "blocked": false,
+      "flood_penalized": false,
+      "flood_overlap": 0.0,
+      "coordinates": [
+        [
+          91.695,
+          26.115
+        ],
+        [
+          91.735,
+          26.115
+        ]
+      ]
+    },
+    {
+      "edge_id": "r_s2_s3",
+      "u": "n_91.7350_26.1150",
+      "v": "n_91.7750_26.1150",
+      "name": "GS Road East",
+      "length_m": 3993.73,
+      "blocked": false,
+      "flood_penalized": false,
+      "flood_overlap": 0.0,
+      "coordinates": [
+        [
+          91.735,
+          26.115
+        ],
+        [
+          91.775,
+          26.115
+        ]
+      ]
+    },
+    {
+      "edge_id": "r_w_nm",
+      "u": "n_91.6950_26.1800",
+      "v": "n_91.6950_26.1450",
+      "name": "Saraighat Link North",
+      "length_m": 3891.82,
+      "blocked": false,
+      "flood_penalized": false,
+      "flood_overlap": 0.0,
+      "coordinates": [
+        [
+          91.695,
+          26.18
+        ],
+        [
+          91.695,
+          26.145
+        ]
+      ]
+    },
+    {
+      "edge_id": "r_w_ms",
+      "u": "n_91.6950_26.1450",
+      "v": "n_91.6950_26.1150",
+      "name": "Saraighat Link South",
+      "length_m": 3335.85,
+      "blocked": false,
+      "flood_penalized": false,
+      "flood_overlap": 0.0,
+      "coordinates": [
+        [
+          91.695,
+          26.145
+        ],
+        [
+          91.695,
+          26.115
+        ]
+      ]
+    },
+    {
+      "edge_id": "r_c_nm",
+      "u": "n_91.7350_26.1800",
+      "v": "n_91.7350_26.1450",
+      "name": "Central River Crossing North",
+      "length_m": 3891.82,
+      "blocked": true,
+      "flood_penalized": false,
+      "flood_overlap": 0.7232,
+      "coordinates": [
+        [
+          91.735,
+          26.18
+        ],
+        [
+          91.735,
+          26.145
+        ]
+      ]
+    },
+    {
+      "edge_id": "r_c_ms",
+      "u": "n_91.7350_26.1450",
+      "v": "n_91.7350_26.1150",
+      "name": "Central River Crossing South",
+      "length_m": 3335.85,
+      "blocked": true,
+      "flood_penalized": false,
+      "flood_overlap": 0.8437,
+      "coordinates": [
+        [
+          91.735,
+          26.145
+        ],
+        [
+          91.735,
+          26.115
+        ]
+      ]
+    },
+    {
+      "edge_id": "r_e_nm",
+      "u": "n_91.7750_26.1800",
+      "v": "n_91.7750_26.1450",
+      "name": "Noonmati Arterial North",
+      "length_m": 3891.82,
+      "blocked": false,
+      "flood_penalized": false,
+      "flood_overlap": 0.0,
+      "coordinates": [
+        [
+          91.775,
+          26.18
+        ],
+        [
+          91.775,
+          26.145
+        ]
+      ]
+    },
+    {
+      "edge_id": "r_e_ms",
+      "u": "n_91.7750_26.1450",
+      "v": "n_91.7750_26.1150",
+      "name": "Noonmati Arterial South",
+      "length_m": 3335.85,
+      "blocked": false,
+      "flood_penalized": false,
+      "flood_overlap": 0.0,
+      "coordinates": [
+        [
+          91.775,
+          26.145
+        ],
+        [
+          91.775,
+          26.115
+        ]
+      ]
+    },
+    {
+      "edge_id": "r_diag_nw",
+      "u": "n_91.6950_26.1800",
+      "v": "n_91.7350_26.1450",
+      "name": "Amingaon Relief Spur",
+      "length_m": 5575.23,
+      "blocked": true,
+      "flood_penalized": false,
+      "flood_overlap": 0.7232,
+      "coordinates": [
+        [
+          91.695,
+          26.18
+        ],
+        [
+          91.735,
+          26.145
+        ]
+      ]
+    },
+    {
+      "edge_id": "r_diag_se",
+      "u": "n_91.7750_26.1150",
+      "v": "n_91.7350_26.1450",
+      "name": "Dispur Relief Spur",
+      "length_m": 5203.24,
+      "blocked": true,
+      "flood_penalized": false,
+      "flood_overlap": 0.8437,
+      "coordinates": [
+        [
+          91.775,
+          26.115
+        ],
+        [
+          91.735,
+          26.145
+        ]
+      ]
+    }
+  ]
+}

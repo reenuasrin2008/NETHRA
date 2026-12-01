@@ -1,0 +1,42 @@
+{
+  "metadata_source": "SYNTHETIC",
+  "region": "Guwahati / Brahmaputra Floodplain, Assam, India",
+  "updated_at": "2022-06-20T06:00:00Z",
+  "depots": [
+    {
+      "depot_id": "depot_north",
+      "name": "North Guwahati Staging Depot (Amingaon)",
+      "lat": 26.1800,
+      "lon": 91.6950,
+      "address": "Amingaon Logistics Yard, North Guwahati, Kamrup, Assam 781031",
+      "resources": {
+        "rescue_team": 3,
+        "boat": 2,
+        "medical_unit": 1,
+        "supply_truck": 1,
+        "helicopter": 0
+      }
+    },
+    {
+      "depot_id": "depot_south",
+      "name": "South Guwahati Emergency Operations Depot (Dispur)",
+      "lat": 26.1150,
+      "lon": 91.7750,
+      "address": "Khanapara Relief Staging Compound, Dispur, Guwahati, Assam 781022",
+      "resources": {
+        "rescue_team": 3,
+        "boat": 2,
+        "medical_unit": 1,
+        "supply_truck": 2,
+        "helicopter": 0
+      }
+    }
+  ],
+  "totals": {
+    "rescue_team": 6,
+    "boat": 4,
+    "medical_unit": 2,
+    "supply_truck": 3,
+    "helicopter": 0
+  }
+}

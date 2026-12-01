@@ -1,0 +1,980 @@
+{
+  "status": "VERIFIED",
+  "allocations": [
+    {
+      "allocation_id": "alloc_001",
+      "zone_id": "sector_2",
+      "resource_type": "rescue_team",
+      "quantity": 1,
+      "depot_id": "depot_south",
+      "depot_name": "South Guwahati Emergency Operations Depot (Dispur)",
+      "route_id": "route_depot_south_sector_2_rescue_team",
+      "eta_min": 7.99,
+      "route_status": "OPEN",
+      "evidence": [
+        "priority_score=0.7571",
+        "exposed_population=18",
+        "flood_fraction=0.5195",
+        "route=route_depot_south_sector_2_rescue_team"
+      ]
+    },
+    {
+      "allocation_id": "alloc_002",
+      "zone_id": "sector_2",
+      "resource_type": "boat",
+      "quantity": 1,
+      "depot_id": "depot_south",
+      "depot_name": "South Guwahati Emergency Operations Depot (Dispur)",
+      "route_id": "route_depot_south_sector_2_boat",
+      "eta_min": 13.31,
+      "route_status": "OPEN",
+      "evidence": [
+        "priority_score=0.7571",
+        "exposed_population=18",
+        "flood_fraction=0.5195",
+        "route=route_depot_south_sector_2_boat"
+      ]
+    },
+    {
+      "allocation_id": "alloc_003",
+      "zone_id": "sector_2",
+      "resource_type": "medical_unit",
+      "quantity": 1,
+      "depot_id": "depot_south",
+      "depot_name": "South Guwahati Emergency Operations Depot (Dispur)",
+      "route_id": "route_depot_south_sector_2_medical_unit",
+      "eta_min": 7.99,
+      "route_status": "OPEN",
+      "evidence": [
+        "priority_score=0.7571",
+        "exposed_population=18",
+        "flood_fraction=0.5195",
+        "route=route_depot_south_sector_2_medical_unit"
+      ]
+    },
+    {
+      "allocation_id": "alloc_004",
+      "zone_id": "sector_2",
+      "resource_type": "supply_truck",
+      "quantity": 1,
+      "depot_id": "depot_south",
+      "depot_name": "South Guwahati Emergency Operations Depot (Dispur)",
+      "route_id": "route_depot_south_sector_2_supply_truck",
+      "eta_min": 7.99,
+      "route_status": "OPEN",
+      "evidence": [
+        "priority_score=0.7571",
+        "exposed_population=18",
+        "flood_fraction=0.5195",
+        "route=route_depot_south_sector_2_supply_truck"
+      ]
+    },
+    {
+      "allocation_id": "alloc_005",
+      "zone_id": "sector_5",
+      "resource_type": "rescue_team",
+      "quantity": 1,
+      "depot_id": "depot_north",
+      "depot_name": "North Guwahati Staging Depot (Amingaon)",
+      "route_id": "route_depot_north_sector_5_rescue_team",
+      "eta_min": 7.98,
+      "route_status": "OPEN",
+      "evidence": [
+        "priority_score=0.5907",
+        "exposed_population=9",
+        "flood_fraction=0.5625",
+        "route=route_depot_north_sector_5_rescue_team"
+      ]
+    },
+    {
+      "allocation_id": "alloc_006",
+      "zone_id": "sector_5",
+      "resource_type": "boat",
+      "quantity": 1,
+      "depot_id": "depot_north",
+      "depot_name": "North Guwahati Staging Depot (Amingaon)",
+      "route_id": "route_depot_north_sector_5_boat",
+      "eta_min": 13.31,
+      "route_status": "OPEN",
+      "evidence": [
+        "priority_score=0.5907",
+        "exposed_population=9",
+        "flood_fraction=0.5625",
+        "route=route_depot_north_sector_5_boat"
+      ]
+    },
+    {
+      "allocation_id": "alloc_007",
+      "zone_id": "sector_5",
+      "resource_type": "medical_unit",
+      "quantity": 1,
+      "depot_id": "depot_north",
+      "depot_name": "North Guwahati Staging Depot (Amingaon)",
+      "route_id": "route_depot_north_sector_5_medical_unit",
+      "eta_min": 7.98,
+      "route_status": "OPEN",
+      "evidence": [
+        "priority_score=0.5907",
+        "exposed_population=9",
+        "flood_fraction=0.5625",
+        "route=route_depot_north_sector_5_medical_unit"
+      ]
+    },
+    {
+      "allocation_id": "alloc_008",
+      "zone_id": "sector_5",
+      "resource_type": "supply_truck",
+      "quantity": 1,
+      "depot_id": "depot_north",
+      "depot_name": "North Guwahati Staging Depot (Amingaon)",
+      "route_id": "route_depot_north_sector_5_supply_truck",
+      "eta_min": 7.98,
+      "route_status": "OPEN",
+      "evidence": [
+        "priority_score=0.5907",
+        "exposed_population=9",
+        "flood_fraction=0.5625",
+        "route=route_depot_north_sector_5_supply_truck"
+      ]
+    },
+    {
+      "allocation_id": "alloc_009",
+      "zone_id": "sector_3",
+      "resource_type": "rescue_team",
+      "quantity": 1,
+      "depot_id": "depot_south",
+      "depot_name": "South Guwahati Emergency Operations Depot (Dispur)",
+      "route_id": "route_depot_south_sector_3_rescue_team",
+      "eta_min": 0.5,
+      "route_status": "OPEN",
+      "evidence": [
+        "priority_score=0.4818",
+        "exposed_population=9",
+        "flood_fraction=0.2842",
+        "route=route_depot_south_sector_3_rescue_team"
+      ]
+    },
+    {
+      "allocation_id": "alloc_010",
+      "zone_id": "sector_3",
+      "resource_type": "boat",
+      "quantity": 1,
+      "depot_id": "depot_south",
+      "depot_name": "South Guwahati Emergency Operations Depot (Dispur)",
+      "route_id": "route_depot_south_sector_3_boat",
+      "eta_min": 0.5,
+      "route_status": "OPEN",
+      "evidence": [
+        "priority_score=0.4818",
+        "exposed_population=9",
+        "flood_fraction=0.2842",
+        "route=route_depot_south_sector_3_boat"
+      ]
+    },
+    {
+      "allocation_id": "alloc_011",
+      "zone_id": "sector_3",
+      "resource_type": "supply_truck",
+      "quantity": 1,
+      "depot_id": "depot_south",
+      "depot_name": "South Guwahati Emergency Operations Depot (Dispur)",
+      "route_id": "route_depot_south_sector_3_supply_truck",
+      "eta_min": 0.5,
+      "route_status": "OPEN",
+      "evidence": [
+        "priority_score=0.4818",
+        "exposed_population=9",
+        "flood_fraction=0.2842",
+        "route=route_depot_south_sector_3_supply_truck"
+      ]
+    },
+    {
+      "allocation_id": "alloc_012",
+      "zone_id": "sector_6",
+      "resource_type": "rescue_team",
+      "quantity": 1,
+      "depot_id": "depot_south",
+      "depot_name": "South Guwahati Emergency Operations Depot (Dispur)",
+      "route_id": "route_depot_south_sector_6_rescue_team",
+      "eta_min": 14.46,
+      "route_status": "OPEN",
+      "evidence": [
+        "priority_score=0.3322",
+        "exposed_population=4",
+        "flood_fraction=0.1655",
+        "route=route_depot_south_sector_6_rescue_team"
+      ]
+    },
+    {
+      "allocation_id": "alloc_013",
+      "zone_id": "sector_6",
+      "resource_type": "boat",
+      "quantity": 1,
+      "depot_id": "depot_north",
+      "depot_name": "North Guwahati Staging Depot (Amingaon)",
+      "route_id": "route_depot_north_sector_6_boat",
+      "eta_min": 26.61,
+      "route_status": "OPEN",
+      "evidence": [
+        "priority_score=0.3322",
+        "exposed_population=4",
+        "flood_fraction=0.1655",
+        "route=route_depot_north_sector_6_boat"
+      ]
+    },
+    {
+      "allocation_id": "alloc_014",
+      "zone_id": "sector_4",
+      "resource_type": "rescue_team",
+      "quantity": 1,
+      "depot_id": "depot_north",
+      "depot_name": "North Guwahati Staging Depot (Amingaon)",
+      "route_id": "route_depot_north_sector_4_rescue_team",
+      "eta_min": 0.5,
+      "route_status": "OPEN",
+      "evidence": [
+        "priority_score=0.252",
+        "exposed_population=4",
+        "flood_fraction=0.2461",
+        "route=route_depot_north_sector_4_rescue_team"
+      ]
+    },
+    {
+      "allocation_id": "alloc_015",
+      "zone_id": "sector_1",
+      "resource_type": "rescue_team",
+      "quantity": 1,
+      "depot_id": "depot_north",
+      "depot_name": "North Guwahati Staging Depot (Amingaon)",
+      "route_id": "route_depot_north_sector_1_rescue_team",
+      "eta_min": 14.46,
+      "route_status": "OPEN",
+      "evidence": [
+        "priority_score=0.1149",
+        "exposed_population=0",
+        "flood_fraction=0.0928",
+        "route=route_depot_north_sector_1_rescue_team"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "route_id": "route_depot_south_sector_2_rescue_team",
+      "depot_id": "depot_south",
+      "zone_id": "sector_2",
+      "edge_ids": [
+        "r_s2_s3"
+      ],
+      "coordinates": [
+        [
+          91.775,
+          26.115
+        ],
+        [
+          91.735,
+          26.115
+        ]
+      ],
+      "length_m": 3993.73,
+      "eta_min": 7.99,
+      "flood_penalized": false,
+      "has_blocked_edge": false
+    },
+    {
+      "route_id": "route_depot_south_sector_2_boat",
+      "depot_id": "depot_south",
+      "zone_id": "sector_2",
+      "edge_ids": [
+        "r_s2_s3"
+      ],
+      "coordinates": [
+        [
+          91.775,
+          26.115
+        ],
+        [
+          91.735,
+          26.115
+        ]
+      ],
+      "length_m": 3993.73,
+      "eta_min": 13.31,
+      "flood_penalized": false,
+      "has_blocked_edge": false
+    },
+    {
+      "route_id": "route_depot_south_sector_2_medical_unit",
+      "depot_id": "depot_south",
+      "zone_id": "sector_2",
+      "edge_ids": [
+        "r_s2_s3"
+      ],
+      "coordinates": [
+        [
+          91.775,
+          26.115
+        ],
+        [
+          91.735,
+          26.115
+        ]
+      ],
+      "length_m": 3993.73,
+      "eta_min": 7.99,
+      "flood_penalized": false,
+      "has_blocked_edge": false
+    },
+    {
+      "route_id": "route_depot_south_sector_2_supply_truck",
+      "depot_id": "depot_south",
+      "zone_id": "sector_2",
+      "edge_ids": [
+        "r_s2_s3"
+      ],
+      "coordinates": [
+        [
+          91.775,
+          26.115
+        ],
+        [
+          91.735,
+          26.115
+        ]
+      ],
+      "length_m": 3993.73,
+      "eta_min": 7.99,
+      "flood_penalized": false,
+      "has_blocked_edge": false
+    },
+    {
+      "route_id": "route_depot_north_sector_5_rescue_team",
+      "depot_id": "depot_north",
+      "zone_id": "sector_5",
+      "edge_ids": [
+        "r_n1_n2"
+      ],
+      "coordinates": [
+        [
+          91.695,
+          26.18
+        ],
+        [
+          91.735,
+          26.18
+        ]
+      ],
+      "length_m": 3991.51,
+      "eta_min": 7.98,
+      "flood_penalized": false,
+      "has_blocked_edge": false
+    },
+    {
+      "route_id": "route_depot_north_sector_5_boat",
+      "depot_id": "depot_north",
+      "zone_id": "sector_5",
+      "edge_ids": [
+        "r_n1_n2"
+      ],
+      "coordinates": [
+        [
+          91.695,
+          26.18
+        ],
+        [
+          91.735,
+          26.18
+        ]
+      ],
+      "length_m": 3991.51,
+      "eta_min": 13.31,
+      "flood_penalized": false,
+      "has_blocked_edge": false
+    },
+    {
+      "route_id": "route_depot_north_sector_5_medical_unit",
+      "depot_id": "depot_north",
+      "zone_id": "sector_5",
+      "edge_ids": [
+        "r_n1_n2"
+      ],
+      "coordinates": [
+        [
+          91.695,
+          26.18
+        ],
+        [
+          91.735,
+          26.18
+        ]
+      ],
+      "length_m": 3991.51,
+      "eta_min": 7.98,
+      "flood_penalized": false,
+      "has_blocked_edge": false
+    },
+    {
+      "route_id": "route_depot_north_sector_5_supply_truck",
+      "depot_id": "depot_north",
+      "zone_id": "sector_5",
+      "edge_ids": [
+        "r_n1_n2"
+      ],
+      "coordinates": [
+        [
+          91.695,
+          26.18
+        ],
+        [
+          91.735,
+          26.18
+        ]
+      ],
+      "length_m": 3991.51,
+      "eta_min": 7.98,
+      "flood_penalized": false,
+      "has_blocked_edge": false
+    },
+    {
+      "route_id": "route_depot_south_sector_3_rescue_team",
+      "depot_id": "depot_south",
+      "zone_id": "sector_3",
+      "edge_ids": [
+        "LOCAL_DEPOT"
+      ],
+      "coordinates": [
+        [
+          91.775,
+          26.115
+        ],
+        [
+          91.775,
+          26.115
+        ]
+      ],
+      "length_m": 0.0,
+      "eta_min": 0.5,
+      "flood_penalized": false,
+      "has_blocked_edge": false
+    },
+    {
+      "route_id": "route_depot_south_sector_3_boat",
+      "depot_id": "depot_south",
+      "zone_id": "sector_3",
+      "edge_ids": [
+        "LOCAL_DEPOT"
+      ],
+      "coordinates": [
+        [
+          91.775,
+          26.115
+        ],
+        [
+          91.775,
+          26.115
+        ]
+      ],
+      "length_m": 0.0,
+      "eta_min": 0.5,
+      "flood_penalized": false,
+      "has_blocked_edge": false
+    },
+    {
+      "route_id": "route_depot_south_sector_3_supply_truck",
+      "depot_id": "depot_south",
+      "zone_id": "sector_3",
+      "edge_ids": [
+        "LOCAL_DEPOT"
+      ],
+      "coordinates": [
+        [
+          91.775,
+          26.115
+        ],
+        [
+          91.775,
+          26.115
+        ]
+      ],
+      "length_m": 0.0,
+      "eta_min": 0.5,
+      "flood_penalized": false,
+      "has_blocked_edge": false
+    },
+    {
+      "route_id": "route_depot_south_sector_6_rescue_team",
+      "depot_id": "depot_south",
+      "zone_id": "sector_6",
+      "edge_ids": [
+        "r_e_ms",
+        "r_e_nm"
+      ],
+      "coordinates": [
+        [
+          91.775,
+          26.115
+        ],
+        [
+          91.775,
+          26.145
+        ],
+        [
+          91.775,
+          26.18
+        ]
+      ],
+      "length_m": 7227.67,
+      "eta_min": 14.46,
+      "flood_penalized": false,
+      "has_blocked_edge": false
+    },
+    {
+      "route_id": "route_depot_north_sector_6_boat",
+      "depot_id": "depot_north",
+      "zone_id": "sector_6",
+      "edge_ids": [
+        "r_n1_n2",
+        "r_n2_n3"
+      ],
+      "coordinates": [
+        [
+          91.695,
+          26.18
+        ],
+        [
+          91.735,
+          26.18
+        ],
+        [
+          91.775,
+          26.18
+        ]
+      ],
+      "length_m": 7983.02,
+      "eta_min": 26.61,
+      "flood_penalized": false,
+      "has_blocked_edge": false
+    },
+    {
+      "route_id": "route_depot_north_sector_4_rescue_team",
+      "depot_id": "depot_north",
+      "zone_id": "sector_4",
+      "edge_ids": [
+        "LOCAL_DEPOT"
+      ],
+      "coordinates": [
+        [
+          91.695,
+          26.18
+        ],
+        [
+          91.695,
+          26.18
+        ]
+      ],
+      "length_m": 0.0,
+      "eta_min": 0.5,
+      "flood_penalized": false,
+      "has_blocked_edge": false
+    },
+    {
+      "route_id": "route_depot_north_sector_1_rescue_team",
+      "depot_id": "depot_north",
+      "zone_id": "sector_1",
+      "edge_ids": [
+        "r_w_nm",
+        "r_w_ms"
+      ],
+      "coordinates": [
+        [
+          91.695,
+          26.18
+        ],
+        [
+          91.695,
+          26.145
+        ],
+        [
+          91.695,
+          26.115
+        ]
+      ],
+      "length_m": 7227.67,
+      "eta_min": 14.46,
+      "flood_penalized": false,
+      "has_blocked_edge": false
+    }
+  ],
+  "verification": {
+    "status": "VERIFIED",
+    "claims_verified": 19,
+    "claims_total": 19,
+    "reasons": [],
+    "repaired": false
+  },
+  "agent_states": [
+    {
+      "agent_id": "image_interpretation",
+      "agent_name": "Image Interpretation Agent",
+      "stage": "IMAGE INTERPRETATION",
+      "state": "COMPLETED",
+      "current_operation": "Completed",
+      "steps": [
+        "Reading UAV detection records",
+        "Aggregating person/vehicle/building counts",
+        "Validating detection claims"
+      ],
+      "started_at": "2026-12-01T05:59:46.603145+00:00",
+      "completed_at": "2026-12-01T05:59:46.603812+00:00",
+      "duration_ms": 0.62,
+      "input_summary": "artifacts/detections.json",
+      "output_summary": "36 detections (18 person, 12 vehicle, 6 building)",
+      "claims_verified": 2,
+      "claims_total": 2,
+      "error": null
+    },
+    {
+      "agent_id": "flood_assessment",
+      "agent_name": "Flood Assessment Agent",
+      "stage": "FLOOD ASSESSMENT",
+      "state": "COMPLETED",
+      "current_operation": "Completed",
+      "steps": [
+        "Loading flood mask polygons",
+        "Checking SAR vs NDWI agreement IoU",
+        "Calculating flooded area km2"
+      ],
+      "started_at": "2026-12-01T05:59:46.603873+00:00",
+      "completed_at": "2026-12-01T05:59:46.604170+00:00",
+      "duration_ms": 0.29,
+      "input_summary": "artifacts/flood_mask.geojson, flood_stats.json",
+      "output_summary": "3.1925 km2 flooded (1 polygons, SAR/NDWI IoU=0.848)",
+      "claims_verified": 2,
+      "claims_total": 2,
+      "error": null
+    },
+    {
+      "agent_id": "damage_assessment",
+      "agent_name": "Damage Assessment Agent",
+      "stage": "DAMAGE ASSESSMENT",
+      "state": "COMPLETED",
+      "current_operation": "Completed",
+      "steps": [
+        "Intersecting buildings with flood footprint",
+        "Computing per-sector damage severity"
+      ],
+      "started_at": "2026-12-01T05:59:46.604208+00:00",
+      "completed_at": "2026-12-01T05:59:46.604398+00:00",
+      "duration_ms": 0.18,
+      "input_summary": "zones building footprints + flood mask",
+      "output_summary": "8 damaged buildings across 5 sectors",
+      "claims_verified": 1,
+      "claims_total": 1,
+      "error": null
+    },
+    {
+      "agent_id": "geospatial_analysis",
+      "agent_name": "Geospatial Analysis Agent",
+      "stage": "GEOSPATIAL ANALYSIS",
+      "state": "COMPLETED",
+      "current_operation": "Completed",
+      "steps": [
+        "Loading GDAL-free road graph",
+        "Identifying flood-blocked edges",
+        "Evaluating sector accessibility"
+      ],
+      "started_at": "2026-12-01T05:59:46.604430+00:00",
+      "completed_at": "2026-12-01T05:59:46.605417+00:00",
+      "duration_ms": 0.98,
+      "input_summary": "artifacts/road_graph.json, zones.json",
+      "output_summary": "8 open roads, 6 flood-blocked roads",
+      "claims_verified": 6,
+      "claims_total": 6,
+      "error": null
+    },
+    {
+      "agent_id": "priority_assessment",
+      "agent_name": "Priority Assessment Agent",
+      "stage": "PRIORITY ASSESSMENT",
+      "state": "COMPLETED",
+      "current_operation": "Completed",
+      "steps": [
+        "Normalizing exposed population",
+        "Combining damage, flood & inaccessibility",
+        "Ranking affected sectors"
+      ],
+      "started_at": "2026-12-01T05:59:46.605457+00:00",
+      "completed_at": "2026-12-01T05:59:46.606262+00:00",
+      "duration_ms": 0.8,
+      "input_summary": "0.35 POP + 0.25 DMG + 0.20 FLD + 0.20 INACC",
+      "output_summary": "Ranked 6 sectors; highest priority: Sector 2",
+      "claims_verified": 6,
+      "claims_total": 6,
+      "error": null
+    },
+    {
+      "agent_id": "resource_planning",
+      "agent_name": "Resource Planning Agent",
+      "stage": "RESOURCE PLANNING",
+      "state": "COMPLETED",
+      "current_operation": "Completed",
+      "steps": [
+        "Reading depot inventory limits",
+        "Assigning units greedily by priority",
+        "Computing unblocked shortest routes & ETAs"
+      ],
+      "started_at": "2026-12-01T05:59:46.606297+00:00",
+      "completed_at": "2026-12-01T05:59:46.609455+00:00",
+      "duration_ms": 3.15,
+      "input_summary": "data/resources.json + road_graph.json",
+      "output_summary": "Recommended 15 allocations & 15 safe routes (decision support)",
+      "claims_verified": 19,
+      "claims_total": 19,
+      "error": null
+    },
+    {
+      "agent_id": "verification",
+      "agent_name": "Verification Agent",
+      "stage": "VERIFICATION",
+      "state": "COMPLETED",
+      "current_operation": "Completed",
+      "steps": [
+        "Verifying counts against raw tool outputs",
+        "Confirming allocations <= inventory",
+        "Checking zero blocked edges on all routes"
+      ],
+      "started_at": "2026-12-01T05:59:46.609495+00:00",
+      "completed_at": "2026-12-01T05:59:46.609509+00:00",
+      "duration_ms": 0.0,
+      "input_summary": "19 structured claims",
+      "output_summary": "VERIFIED: Claims Verified 19/19",
+      "claims_verified": 19,
+      "claims_total": 19,
+      "error": null
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "route_route_depot_south_sector_2_rescue_team",
+      "text": "Safe unblocked route route_depot_south_sector_2_rescue_team to sector_2",
+      "type": "route",
+      "value": [
+        "r_s2_s3"
+      ],
+      "unit": "",
+      "source_tool": "get_road_network",
+      "source_ref": "route_depot_south_sector_2_rescue_team",
+      "tolerance": 0.0
+    },
+    {
+      "claim_id": "route_route_depot_south_sector_2_boat",
+      "text": "Safe unblocked route route_depot_south_sector_2_boat to sector_2",
+      "type": "route",
+      "value": [
+        "r_s2_s3"
+      ],
+      "unit": "",
+      "source_tool": "get_road_network",
+      "source_ref": "route_depot_south_sector_2_boat",
+      "tolerance": 0.0
+    },
+    {
+      "claim_id": "route_route_depot_south_sector_2_medical_unit",
+      "text": "Safe unblocked route route_depot_south_sector_2_medical_unit to sector_2",
+      "type": "route",
+      "value": [
+        "r_s2_s3"
+      ],
+      "unit": "",
+      "source_tool": "get_road_network",
+      "source_ref": "route_depot_south_sector_2_medical_unit",
+      "tolerance": 0.0
+    },
+    {
+      "claim_id": "route_route_depot_south_sector_2_supply_truck",
+      "text": "Safe unblocked route route_depot_south_sector_2_supply_truck to sector_2",
+      "type": "route",
+      "value": [
+        "r_s2_s3"
+      ],
+      "unit": "",
+      "source_tool": "get_road_network",
+      "source_ref": "route_depot_south_sector_2_supply_truck",
+      "tolerance": 0.0
+    },
+    {
+      "claim_id": "route_route_depot_north_sector_5_rescue_team",
+      "text": "Safe unblocked route route_depot_north_sector_5_rescue_team to sector_5",
+      "type": "route",
+      "value": [
+        "r_n1_n2"
+      ],
+      "unit": "",
+      "source_tool": "get_road_network",
+      "source_ref": "route_depot_north_sector_5_rescue_team",
+      "tolerance": 0.0
+    },
+    {
+      "claim_id": "route_route_depot_north_sector_5_boat",
+      "text": "Safe unblocked route route_depot_north_sector_5_boat to sector_5",
+      "type": "route",
+      "value": [
+        "r_n1_n2"
+      ],
+      "unit": "",
+      "source_tool": "get_road_network",
+      "source_ref": "route_depot_north_sector_5_boat",
+      "tolerance": 0.0
+    },
+    {
+      "claim_id": "route_route_depot_north_sector_5_medical_unit",
+      "text": "Safe unblocked route route_depot_north_sector_5_medical_unit to sector_5",
+      "type": "route",
+      "value": [
+        "r_n1_n2"
+      ],
+      "unit": "",
+      "source_tool": "get_road_network",
+      "source_ref": "route_depot_north_sector_5_medical_unit",
+      "tolerance": 0.0
+    },
+    {
+      "claim_id": "route_route_depot_north_sector_5_supply_truck",
+      "text": "Safe unblocked route route_depot_north_sector_5_supply_truck to sector_5",
+      "type": "route",
+      "value": [
+        "r_n1_n2"
+      ],
+      "unit": "",
+      "source_tool": "get_road_network",
+      "source_ref": "route_depot_north_sector_5_supply_truck",
+      "tolerance": 0.0
+    },
+    {
+      "claim_id": "route_route_depot_south_sector_3_rescue_team",
+      "text": "Safe unblocked route route_depot_south_sector_3_rescue_team to sector_3",
+      "type": "route",
+      "value": [
+        "LOCAL_DEPOT"
+      ],
+      "unit": "",
+      "source_tool": "get_road_network",
+      "source_ref": "route_depot_south_sector_3_rescue_team",
+      "tolerance": 0.0
+    },
+    {
+      "claim_id": "route_route_depot_south_sector_3_boat",
+      "text": "Safe unblocked route route_depot_south_sector_3_boat to sector_3",
+      "type": "route",
+      "value": [
+        "LOCAL_DEPOT"
+      ],
+      "unit": "",
+      "source_tool": "get_road_network",
+      "source_ref": "route_depot_south_sector_3_boat",
+      "tolerance": 0.0
+    },
+    {
+      "claim_id": "route_route_depot_south_sector_3_supply_truck",
+      "text": "Safe unblocked route route_depot_south_sector_3_supply_truck to sector_3",
+      "type": "route",
+      "value": [
+        "LOCAL_DEPOT"
+      ],
+      "unit": "",
+      "source_tool": "get_road_network",
+      "source_ref": "route_depot_south_sector_3_supply_truck",
+      "tolerance": 0.0
+    },
+    {
+      "claim_id": "route_route_depot_south_sector_6_rescue_team",
+      "text": "Safe unblocked route route_depot_south_sector_6_rescue_team to sector_6",
+      "type": "route",
+      "value": [
+        "r_e_ms",
+        "r_e_nm"
+      ],
+      "unit": "",
+      "source_tool": "get_road_network",
+      "source_ref": "route_depot_south_sector_6_rescue_team",
+      "tolerance": 0.0
+    },
+    {
+      "claim_id": "route_route_depot_north_sector_6_boat",
+      "text": "Safe unblocked route route_depot_north_sector_6_boat to sector_6",
+      "type": "route",
+      "value": [
+        "r_n1_n2",
+        "r_n2_n3"
+      ],
+      "unit": "",
+      "source_tool": "get_road_network",
+      "source_ref": "route_depot_north_sector_6_boat",
+      "tolerance": 0.0
+    },
+    {
+      "claim_id": "route_route_depot_north_sector_4_rescue_team",
+      "text": "Safe unblocked route route_depot_north_sector_4_rescue_team to sector_4",
+      "type": "route",
+      "value": [
+        "LOCAL_DEPOT"
+      ],
+      "unit": "",
+      "source_tool": "get_road_network",
+      "source_ref": "route_depot_north_sector_4_rescue_team",
+      "tolerance": 0.0
+    },
+    {
+      "claim_id": "route_route_depot_north_sector_1_rescue_team",
+      "text": "Safe unblocked route route_depot_north_sector_1_rescue_team to sector_1",
+      "type": "route",
+      "value": [
+        "r_w_nm",
+        "r_w_ms"
+      ],
+      "unit": "",
+      "source_tool": "get_road_network",
+      "source_ref": "route_depot_north_sector_1_rescue_team",
+      "tolerance": 0.0
+    },
+    {
+      "claim_id": "alloc_total_rescue_team",
+      "text": "Recommended allocation: 6 rescue_team",
+      "type": "allocation",
+      "value": 6,
+      "unit": "rescue_team",
+      "source_tool": "get_resources",
+      "source_ref": "rescue_team",
+      "tolerance": 0.0
+    },
+    {
+      "claim_id": "alloc_total_boat",
+      "text": "Recommended allocation: 4 boat",
+      "type": "allocation",
+      "value": 4,
+      "unit": "boat",
+      "source_tool": "get_resources",
+      "source_ref": "boat",
+      "tolerance": 0.0
+    },
+    {
+      "claim_id": "alloc_total_medical_unit",
+      "text": "Recommended allocation: 2 medical_unit",
+      "type": "allocation",
+      "value": 2,
+      "unit": "medical_unit",
+      "source_tool": "get_resources",
+      "source_ref": "medical_unit",
+      "tolerance": 0.0
+    },
+    {
+      "claim_id": "alloc_total_supply_truck",
+      "text": "Recommended allocation: 3 supply_truck",
+      "type": "allocation",
+      "value": 3,
+      "unit": "supply_truck",
+      "source_tool": "get_resources",
+      "source_ref": "supply_truck",
+      "tolerance": 0.0
+    }
+  ]
+}

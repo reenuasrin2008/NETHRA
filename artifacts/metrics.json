@@ -1,0 +1,174 @@
+{
+  "seed": 42,
+  "n_samples": 10000,
+  "target_m": 10.0,
+  "metadata_source": "SYNTHETIC",
+  "scenarios": {
+    "consumer_gnss": {
+      "scenario": "consumer_gnss",
+      "n_samples": 10000,
+      "mean_error_m": 2.479,
+      "median_error_m": 2.3054,
+      "rmse_m": 2.807,
+      "cep50_m": 2.3054,
+      "cep90_m": 4.278,
+      "target_m": 10.0,
+      "status": "PASS"
+    },
+    "rtk": {
+      "scenario": "rtk",
+      "n_samples": 10000,
+      "mean_error_m": 0.5311,
+      "median_error_m": 0.4986,
+      "rmse_m": 0.6001,
+      "cep50_m": 0.4986,
+      "cep90_m": 0.9086,
+      "target_m": 10.0,
+      "status": "PASS"
+    },
+    "degraded": {
+      "scenario": "degraded",
+      "n_samples": 10000,
+      "mean_error_m": 6.4832,
+      "median_error_m": 6.0745,
+      "rmse_m": 7.3295,
+      "cep50_m": 6.0745,
+      "cep90_m": 11.2044,
+      "target_m": 10.0,
+      "status": "PASS"
+    }
+  },
+  "noise_sweep": [
+    {
+      "noise_scale": 0.25,
+      "gnss_horiz_sigma_m": 0.5,
+      "attitude_sigma_deg": 0.125,
+      "mean_error_m": 0.6192,
+      "cep90_m": 1.0664,
+      "status": "PASS"
+    },
+    {
+      "noise_scale": 0.5,
+      "gnss_horiz_sigma_m": 1.0,
+      "attitude_sigma_deg": 0.25,
+      "mean_error_m": 1.2199,
+      "cep90_m": 2.1054,
+      "status": "PASS"
+    },
+    {
+      "noise_scale": 1.0,
+      "gnss_horiz_sigma_m": 2.0,
+      "attitude_sigma_deg": 0.5,
+      "mean_error_m": 2.4332,
+      "cep90_m": 4.1392,
+      "status": "PASS"
+    },
+    {
+      "noise_scale": 1.5,
+      "gnss_horiz_sigma_m": 3.0,
+      "attitude_sigma_deg": 0.75,
+      "mean_error_m": 3.7054,
+      "cep90_m": 6.3827,
+      "status": "PASS"
+    },
+    {
+      "noise_scale": 2.0,
+      "gnss_horiz_sigma_m": 4.0,
+      "attitude_sigma_deg": 1.0,
+      "mean_error_m": 4.9059,
+      "cep90_m": 8.5549,
+      "status": "PASS"
+    },
+    {
+      "noise_scale": 2.5,
+      "gnss_horiz_sigma_m": 5.0,
+      "attitude_sigma_deg": 1.25,
+      "mean_error_m": 6.1435,
+      "cep90_m": 10.5304,
+      "status": "PASS"
+    },
+    {
+      "noise_scale": 3.0,
+      "gnss_horiz_sigma_m": 6.0,
+      "attitude_sigma_deg": 1.5,
+      "mean_error_m": 7.5503,
+      "cep90_m": 12.9439,
+      "status": "PASS"
+    },
+    {
+      "noise_scale": 4.0,
+      "gnss_horiz_sigma_m": 8.0,
+      "attitude_sigma_deg": 2.0,
+      "mean_error_m": 9.8804,
+      "cep90_m": 17.2866,
+      "status": "PASS"
+    },
+    {
+      "noise_scale": 5.0,
+      "gnss_horiz_sigma_m": 10.0,
+      "attitude_sigma_deg": 2.5,
+      "mean_error_m": 12.4728,
+      "cep90_m": 21.1783,
+      "status": "FAIL"
+    }
+  ],
+  "failure_crossing_scale": 5.0,
+  "sensitivity_tornado": [
+    {
+      "source": "gnss_horiz_sigma_m",
+      "sigma": 2.0,
+      "mean_error_m": 1.7979,
+      "cep90_m": 3.0598
+    },
+    {
+      "source": "attitude_sigma_deg",
+      "sigma": 0.5,
+      "mean_error_m": 1.1551,
+      "cep90_m": 1.9636
+    },
+    {
+      "source": "gnss_vert_sigma_m",
+      "sigma": 3.5,
+      "mean_error_m": 0.8354,
+      "cep90_m": 1.7286
+    },
+    {
+      "source": "dem_sigma_m",
+      "sigma": 2.0,
+      "mean_error_m": 0.4824,
+      "cep90_m": 0.9909
+    },
+    {
+      "source": "gimbal_sigma_deg",
+      "sigma": 0.3,
+      "mean_error_m": 0.462,
+      "cep90_m": 0.9484
+    },
+    {
+      "source": "time_sync_sigma_s",
+      "sigma": 0.05,
+      "mean_error_m": 0.322,
+      "cep90_m": 0.6708
+    },
+    {
+      "source": "pixel_sigma_px",
+      "sigma": 2.0,
+      "mean_error_m": 0.2609,
+      "cep90_m": 0.4469
+    },
+    {
+      "source": "focal_sigma_px",
+      "sigma": 5.0,
+      "mean_error_m": 0.0849,
+      "cep90_m": 0.1497
+    }
+  ],
+  "groundtruth_math_check": {
+    "validation_scope": "math_validation_only_not_real_world_accuracy",
+    "num_points": 5,
+    "pixel_noise_sigma_px": 1.5,
+    "zero_noise_max_error_m": 0.0,
+    "noisy_mean_error_m": 0.1939,
+    "noisy_max_error_m": 0.3652
+  }
+}

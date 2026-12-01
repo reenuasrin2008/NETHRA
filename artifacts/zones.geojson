@@ -1,0 +1,305 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.71666666666667,
+              26.1
+            ],
+            [
+              91.71666666666667,
+              26.145000000000003
+            ],
+            [
+              91.68,
+              26.145000000000003
+            ],
+            [
+              91.68,
+              26.1
+            ],
+            [
+              91.71666666666667,
+              26.1
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "sector_1",
+        "name": "Sector 1",
+        "centroid_lat": 26.1225,
+        "centroid_lon": 91.698333,
+        "detections_count": 0,
+        "person_count": 0,
+        "vehicle_count": 0,
+        "building_count": 0,
+        "flood_fraction": 0.0928,
+        "exposed_population": 0,
+        "population_source": "OSM_BUILDING_PROXY",
+        "damaged_buildings": 0,
+        "damage_severity": 0.0,
+        "accessibility": 0.5182,
+        "nearest_facility_m": 1231.1,
+        "node_id": "n_91.6950_26.1150",
+        "priority_score": 0.0,
+        "priority_breakdown": {}
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.75333333333334,
+              26.1
+            ],
+            [
+              91.75333333333334,
+              26.145000000000003
+            ],
+            [
+              91.71666666666667,
+              26.145000000000003
+            ],
+            [
+              91.71666666666667,
+              26.1
+            ],
+            [
+              91.75333333333334,
+              26.1
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "sector_2",
+        "name": "Sector 2",
+        "centroid_lat": 26.1225,
+        "centroid_lon": 91.735,
+        "detections_count": 36,
+        "person_count": 18,
+        "vehicle_count": 12,
+        "building_count": 6,
+        "flood_fraction": 0.5195,
+        "exposed_population": 18,
+        "population_source": "OSM_BUILDING_PROXY",
+        "damaged_buildings": 2,
+        "damage_severity": 1.0,
+        "accessibility": 0.7338,
+        "nearest_facility_m": 4420.9,
+        "node_id": "n_91.7350_26.1150",
+        "priority_score": 0.0,
+        "priority_breakdown": {}
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.79,
+              26.1
+            ],
+            [
+              91.79,
+              26.145000000000003
+            ],
+            [
+              91.75333333333334,
+              26.145000000000003
+            ],
+            [
+              91.75333333333334,
+              26.1
+            ],
+            [
+              91.79,
+              26.1
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "sector_3",
+        "name": "Sector 3",
+        "centroid_lat": 26.1225,
+        "centroid_lon": 91.771667,
+        "detections_count": 0,
+        "person_count": 0,
+        "vehicle_count": 0,
+        "building_count": 0,
+        "flood_fraction": 0.2842,
+        "exposed_population": 9,
+        "population_source": "OSM_BUILDING_PROXY",
+        "damaged_buildings": 2,
+        "damage_severity": 1.0,
+        "accessibility": 1.0,
+        "nearest_facility_m": 933.5,
+        "node_id": "n_91.7750_26.1150",
+        "priority_score": 0.0,
+        "priority_breakdown": {}
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.71666666666667,
+              26.145000000000003
+            ],
+            [
+              91.71666666666667,
+              26.19
+            ],
+            [
+              91.68,
+              26.19
+            ],
+            [
+              91.68,
+              26.145000000000003
+            ],
+            [
+              91.71666666666667,
+              26.145000000000003
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "sector_4",
+        "name": "Sector 4",
+        "centroid_lat": 26.1675,
+        "centroid_lon": 91.698333,
+        "detections_count": 0,
+        "person_count": 0,
+        "vehicle_count": 0,
+        "building_count": 0,
+        "flood_fraction": 0.2461,
+        "exposed_population": 4,
+        "population_source": "OSM_BUILDING_PROXY",
+        "damaged_buildings": 1,
+        "damage_severity": 0.5,
+        "accessibility": 1.0,
+        "nearest_facility_m": 3997.7,
+        "node_id": "n_91.6950_26.1800",
+        "priority_score": 0.0,
+        "priority_breakdown": {}
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.75333333333334,
+              26.145000000000003
+            ],
+            [
+              91.75333333333334,
+              26.19
+            ],
+            [
+              91.71666666666667,
+              26.19
+            ],
+            [
+              91.71666666666667,
+              26.145000000000003
+            ],
+            [
+              91.75333333333334,
+              26.145000000000003
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "sector_5",
+        "name": "Sector 5",
+        "centroid_lat": 26.1675,
+        "centroid_lon": 91.735,
+        "detections_count": 0,
+        "person_count": 0,
+        "vehicle_count": 0,
+        "building_count": 0,
+        "flood_fraction": 0.5625,
+        "exposed_population": 9,
+        "population_source": "OSM_BUILDING_PROXY",
+        "damaged_buildings": 2,
+        "damage_severity": 1.0,
+        "accessibility": 0.7339,
+        "nearest_facility_m": 1824.6,
+        "node_id": "n_91.7350_26.1800",
+        "priority_score": 0.0,
+        "priority_breakdown": {}
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.79,
+              26.145000000000003
+            ],
+            [
+              91.79,
+              26.19
+            ],
+            [
+              91.75333333333334,
+              26.19
+            ],
+            [
+              91.75333333333334,
+              26.145000000000003
+            ],
+            [
+              91.79,
+              26.145000000000003
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "zone_id": "sector_6",
+        "name": "Sector 6",
+        "centroid_lat": 26.1675,
+        "centroid_lon": 91.771667,
+        "detections_count": 0,
+        "person_count": 0,
+        "vehicle_count": 0,
+        "building_count": 0,
+        "flood_fraction": 0.1655,
+        "exposed_population": 4,
+        "population_source": "OSM_BUILDING_PROXY",
+        "damaged_buildings": 1,
+        "damage_severity": 0.5,
+        "accessibility": 0.5182,
+        "nearest_facility_m": 1545.1,
+        "node_id": "n_91.7750_26.1800",
+        "priority_score": 0.0,
+        "priority_breakdown": {}
+      }
+    }
+  ]
+}

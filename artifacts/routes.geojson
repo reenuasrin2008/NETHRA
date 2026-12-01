@@ -1,0 +1,440 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.775,
+            26.115
+          ],
+          [
+            91.735,
+            26.115
+          ]
+        ]
+      },
+      "properties": {
+        "route_id": "route_depot_south_sector_2_rescue_team",
+        "depot_id": "depot_south",
+        "zone_id": "sector_2",
+        "edge_ids": [
+          "r_s2_s3"
+        ],
+        "length_m": 3993.73,
+        "eta_min": 7.99,
+        "flood_penalized": false,
+        "has_blocked_edge": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.775,
+            26.115
+          ],
+          [
+            91.735,
+            26.115
+          ]
+        ]
+      },
+      "properties": {
+        "route_id": "route_depot_south_sector_2_boat",
+        "depot_id": "depot_south",
+        "zone_id": "sector_2",
+        "edge_ids": [
+          "r_s2_s3"
+        ],
+        "length_m": 3993.73,
+        "eta_min": 13.31,
+        "flood_penalized": false,
+        "has_blocked_edge": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.775,
+            26.115
+          ],
+          [
+            91.735,
+            26.115
+          ]
+        ]
+      },
+      "properties": {
+        "route_id": "route_depot_south_sector_2_medical_unit",
+        "depot_id": "depot_south",
+        "zone_id": "sector_2",
+        "edge_ids": [
+          "r_s2_s3"
+        ],
+        "length_m": 3993.73,
+        "eta_min": 7.99,
+        "flood_penalized": false,
+        "has_blocked_edge": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.775,
+            26.115
+          ],
+          [
+            91.735,
+            26.115
+          ]
+        ]
+      },
+      "properties": {
+        "route_id": "route_depot_south_sector_2_supply_truck",
+        "depot_id": "depot_south",
+        "zone_id": "sector_2",
+        "edge_ids": [
+          "r_s2_s3"
+        ],
+        "length_m": 3993.73,
+        "eta_min": 7.99,
+        "flood_penalized": false,
+        "has_blocked_edge": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.695,
+            26.18
+          ],
+          [
+            91.735,
+            26.18
+          ]
+        ]
+      },
+      "properties": {
+        "route_id": "route_depot_north_sector_5_rescue_team",
+        "depot_id": "depot_north",
+        "zone_id": "sector_5",
+        "edge_ids": [
+          "r_n1_n2"
+        ],
+        "length_m": 3991.51,
+        "eta_min": 7.98,
+        "flood_penalized": false,
+        "has_blocked_edge": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.695,
+            26.18
+          ],
+          [
+            91.735,
+            26.18
+          ]
+        ]
+      },
+      "properties": {
+        "route_id": "route_depot_north_sector_5_boat",
+        "depot_id": "depot_north",
+        "zone_id": "sector_5",
+        "edge_ids": [
+          "r_n1_n2"
+        ],
+        "length_m": 3991.51,
+        "eta_min": 13.31,
+        "flood_penalized": false,
+        "has_blocked_edge": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.695,
+            26.18
+          ],
+          [
+            91.735,
+            26.18
+          ]
+        ]
+      },
+      "properties": {
+        "route_id": "route_depot_north_sector_5_medical_unit",
+        "depot_id": "depot_north",
+        "zone_id": "sector_5",
+        "edge_ids": [
+          "r_n1_n2"
+        ],
+        "length_m": 3991.51,
+        "eta_min": 7.98,
+        "flood_penalized": false,
+        "has_blocked_edge": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.695,
+            26.18
+          ],
+          [
+            91.735,
+            26.18
+          ]
+        ]
+      },
+      "properties": {
+        "route_id": "route_depot_north_sector_5_supply_truck",
+        "depot_id": "depot_north",
+        "zone_id": "sector_5",
+        "edge_ids": [
+          "r_n1_n2"
+        ],
+        "length_m": 3991.51,
+        "eta_min": 7.98,
+        "flood_penalized": false,
+        "has_blocked_edge": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.775,
+            26.115
+          ],
+          [
+            91.775,
+            26.115
+          ]
+        ]
+      },
+      "properties": {
+        "route_id": "route_depot_south_sector_3_rescue_team",
+        "depot_id": "depot_south",
+        "zone_id": "sector_3",
+        "edge_ids": [
+          "LOCAL_DEPOT"
+        ],
+        "length_m": 0.0,
+        "eta_min": 0.5,
+        "flood_penalized": false,
+        "has_blocked_edge": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.775,
+            26.115
+          ],
+          [
+            91.775,
+            26.115
+          ]
+        ]
+      },
+      "properties": {
+        "route_id": "route_depot_south_sector_3_boat",
+        "depot_id": "depot_south",
+        "zone_id": "sector_3",
+        "edge_ids": [
+          "LOCAL_DEPOT"
+        ],
+        "length_m": 0.0,
+        "eta_min": 0.5,
+        "flood_penalized": false,
+        "has_blocked_edge": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.775,
+            26.115
+          ],
+          [
+            91.775,
+            26.115
+          ]
+        ]
+      },
+      "properties": {
+        "route_id": "route_depot_south_sector_3_supply_truck",
+        "depot_id": "depot_south",
+        "zone_id": "sector_3",
+        "edge_ids": [
+          "LOCAL_DEPOT"
+        ],
+        "length_m": 0.0,
+        "eta_min": 0.5,
+        "flood_penalized": false,
+        "has_blocked_edge": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.775,
+            26.115
+          ],
+          [
+            91.775,
+            26.145
+          ],
+          [
+            91.775,
+            26.18
+          ]
+        ]
+      },
+      "properties": {
+        "route_id": "route_depot_south_sector_6_rescue_team",
+        "depot_id": "depot_south",
+        "zone_id": "sector_6",
+        "edge_ids": [
+          "r_e_ms",
+          "r_e_nm"
+        ],
+        "length_m": 7227.67,
+        "eta_min": 14.46,
+        "flood_penalized": false,
+        "has_blocked_edge": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.695,
+            26.18
+          ],
+          [
+            91.735,
+            26.18
+          ],
+          [
+            91.775,
+            26.18
+          ]
+        ]
+      },
+      "properties": {
+        "route_id": "route_depot_north_sector_6_boat",
+        "depot_id": "depot_north",
+        "zone_id": "sector_6",
+        "edge_ids": [
+          "r_n1_n2",
+          "r_n2_n3"
+        ],
+        "length_m": 7983.02,
+        "eta_min": 26.61,
+        "flood_penalized": false,
+        "has_blocked_edge": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.695,
+            26.18
+          ],
+          [
+            91.695,
+            26.18
+          ]
+        ]
+      },
+      "properties": {
+        "route_id": "route_depot_north_sector_4_rescue_team",
+        "depot_id": "depot_north",
+        "zone_id": "sector_4",
+        "edge_ids": [
+          "LOCAL_DEPOT"
+        ],
+        "length_m": 0.0,
+        "eta_min": 0.5,
+        "flood_penalized": false,
+        "has_blocked_edge": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.695,
+            26.18
+          ],
+          [
+            91.695,
+            26.145
+          ],
+          [
+            91.695,
+            26.115
+          ]
+        ]
+      },
+      "properties": {
+        "route_id": "route_depot_north_sector_1_rescue_team",
+        "depot_id": "depot_north",
+        "zone_id": "sector_1",
+        "edge_ids": [
+          "r_w_nm",
+          "r_w_ms"
+        ],
+        "length_m": 7227.67,
+        "eta_min": 14.46,
+        "flood_penalized": false,
+        "has_blocked_edge": false
+      }
+    }
+  ]
+}

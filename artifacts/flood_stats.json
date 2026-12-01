@@ -1,0 +1,11 @@
+{
+  "iou": 0.848081,
+  "precision": 0.867788,
+  "recall": 0.973921,
+  "f1": 0.917797,
+  "sar_area_km2": 3.12,
+  "ndwi_area_km2": 2.78,
+  "flooded_area_km2": 3.1925,
+  "flood_fraction": 0.311768,
+  "source": "SYNTHETIC_DEMO"
+}

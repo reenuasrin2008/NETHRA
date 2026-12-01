@@ -1,0 +1,66 @@
+[build-system]
+requires = ["setuptools>=68.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dra"
+version = "0.1.0"
+description = "Agentic AI-Powered Disaster Assessment & Emergency Response System (No Docker)"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "fastapi==0.111.0",
+    "uvicorn[standard]==0.30.1",
+    "pydantic==2.8.2",
+    "PyYAML==6.0.1",
+    "shapely==2.0.4",
+    "networkx==3.3",
+    "numpy==1.26.4",
+    "google-generativeai==0.7.2",
+]
+
+[project.optional-dependencies]
+pipeline = [
+    "torch==2.3.1",
+    "ultralytics==8.2.50",
+    "onnx==1.16.1",
+    "onnxruntime==1.18.1",
+    "opencv-python-headless==4.10.0.84",
+    "rasterio==1.3.10",
+    "osmnx==1.9.3",
+    "geopandas==0.14.4",
+    "scipy==1.13.1",
+    "matplotlib==3.9.0",
+    "pyproj==3.6.1",
+    "pystac-client==0.8.2",
+    "planetary-computer==1.0.0",
+]
+dev = [
+    "pytest==8.2.2",
+    "httpx==0.27.0",
+    "ruff==0.5.1",
+]
+
+[project.scripts]
+dra-pipeline = "dra.pipeline.run:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["dra*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q --tb=short"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "scripts", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]

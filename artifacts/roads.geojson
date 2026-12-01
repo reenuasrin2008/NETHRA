@@ -1,0 +1,341 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.695,
+            26.18
+          ],
+          [
+            91.735,
+            26.18
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "r_n1_n2",
+        "name": "North Bypass West",
+        "length_m": 3991.51,
+        "blocked": false,
+        "flood_penalized": false,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.735,
+            26.18
+          ],
+          [
+            91.775,
+            26.18
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "r_n2_n3",
+        "name": "North Bypass East",
+        "length_m": 3991.51,
+        "blocked": false,
+        "flood_penalized": false,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.695,
+            26.145
+          ],
+          [
+            91.735,
+            26.145
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "r_m1_m2",
+        "name": "Brahmaputra Embankment West",
+        "length_m": 3992.71,
+        "blocked": true,
+        "flood_penalized": false,
+        "status": "blocked"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.735,
+            26.145
+          ],
+          [
+            91.775,
+            26.145
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "r_m2_m3",
+        "name": "Brahmaputra Embankment East",
+        "length_m": 3992.71,
+        "blocked": true,
+        "flood_penalized": false,
+        "status": "blocked"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.695,
+            26.115
+          ],
+          [
+            91.735,
+            26.115
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "r_s1_s2",
+        "name": "GS Road West",
+        "length_m": 3993.73,
+        "blocked": false,
+        "flood_penalized": false,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.735,
+            26.115
+          ],
+          [
+            91.775,
+            26.115
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "r_s2_s3",
+        "name": "GS Road East",
+        "length_m": 3993.73,
+        "blocked": false,
+        "flood_penalized": false,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.695,
+            26.18
+          ],
+          [
+            91.695,
+            26.145
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "r_w_nm",
+        "name": "Saraighat Link North",
+        "length_m": 3891.82,
+        "blocked": false,
+        "flood_penalized": false,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.695,
+            26.145
+          ],
+          [
+            91.695,
+            26.115
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "r_w_ms",
+        "name": "Saraighat Link South",
+        "length_m": 3335.85,
+        "blocked": false,
+        "flood_penalized": false,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.735,
+            26.18
+          ],
+          [
+            91.735,
+            26.145
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "r_c_nm",
+        "name": "Central River Crossing North",
+        "length_m": 3891.82,
+        "blocked": true,
+        "flood_penalized": false,
+        "status": "blocked"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.735,
+            26.145
+          ],
+          [
+            91.735,
+            26.115
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "r_c_ms",
+        "name": "Central River Crossing South",
+        "length_m": 3335.85,
+        "blocked": true,
+        "flood_penalized": false,
+        "status": "blocked"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.775,
+            26.18
+          ],
+          [
+            91.775,
+            26.145
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "r_e_nm",
+        "name": "Noonmati Arterial North",
+        "length_m": 3891.82,
+        "blocked": false,
+        "flood_penalized": false,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.775,
+            26.145
+          ],
+          [
+            91.775,
+            26.115
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "r_e_ms",
+        "name": "Noonmati Arterial South",
+        "length_m": 3335.85,
+        "blocked": false,
+        "flood_penalized": false,
+        "status": "open"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.695,
+            26.18
+          ],
+          [
+            91.735,
+            26.145
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "r_diag_nw",
+        "name": "Amingaon Relief Spur",
+        "length_m": 5575.23,
+        "blocked": true,
+        "flood_penalized": false,
+        "status": "blocked"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.775,
+            26.115
+          ],
+          [
+            91.735,
+            26.145
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "r_diag_se",
+        "name": "Dispur Relief Spur",
+        "length_m": 5203.24,
+        "blocked": true,
+        "flood_penalized": false,
+        "status": "blocked"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+[console_scripts]
+dra-pipeline = dra.pipeline.run:main

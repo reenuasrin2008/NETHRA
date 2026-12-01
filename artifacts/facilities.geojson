@@ -1,0 +1,107 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "facility",
+        "facility_id": "fac_gmch",
+        "name": "Guwahati Medical College Hospital",
+        "kind": "hospital",
+        "status": "ACTIVE"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.768,
+          26.154
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "facility",
+        "facility_id": "fac_shelter_w",
+        "name": "Jalukbari Flood Relief Shelter",
+        "kind": "shelter",
+        "status": "ACTIVE"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.692,
+          26.132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "facility",
+        "facility_id": "fac_fire_c",
+        "name": "Pan Bazar Fire & Rescue Station",
+        "kind": "fire_station",
+        "status": "ACTIVE"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.741,
+          26.183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "facility",
+        "facility_id": "fac_shelter_e",
+        "name": "Dispur Community Shelter",
+        "kind": "shelter",
+        "status": "ACTIVE"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.781,
+          26.122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.695,
+          26.18
+        ]
+      },
+      "properties": {
+        "facility_id": "depot_north",
+        "name": "North Guwahati Staging Depot (Amingaon)",
+        "kind": "depot",
+        "status": "ACTIVE",
+        "metadata_source": "SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.775,
+          26.115
+        ]
+      },
+      "properties": {
+        "facility_id": "depot_south",
+        "name": "South Guwahati Emergency Operations Depot (Dispur)",
+        "kind": "depot",
+        "status": "ACTIVE",
+        "metadata_source": "SYNTHETIC"
+      }
+    }
+  ]
+}
