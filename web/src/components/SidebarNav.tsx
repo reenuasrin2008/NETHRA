@@ -51,20 +51,21 @@ export function SidebarNav({ activePage, onSelectPage, counts }: Props) {
   ];
 
   return (
-    <nav className="sidebar" aria-label="Main Operations Navigation">
+    <nav className="sidebar" aria-label="Primary Operations Navigation">
       <div>
         {navGroups.map((g) => (
-          <div key={g.title} style={{ marginBottom: 8 }}>
+          <div key={g.title} style={{ marginBottom: 8 }} role="group" aria-label={g.title}>
             <div className="nav-section-title">{g.title}</div>
             {g.items.map((item) => (
               <button
                 key={item.id}
                 type="button"
                 className={`nav-btn ${activePage === item.id ? 'active' : ''}`}
+                aria-current={activePage === item.id ? 'page' : undefined}
                 onClick={() => onSelectPage(item.id)}
               >
                 <span>{item.label}</span>
-                {item.pill ? <span className="nav-pill">{item.pill}</span> : null}
+                {item.pill ? <span className="nav-pill" aria-hidden="true">{item.pill}</span> : null}
               </button>
             ))}
           </div>

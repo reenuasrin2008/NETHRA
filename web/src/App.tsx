@@ -182,6 +182,7 @@ export function App() {
 
   return (
     <div className="app-shell">
+      <a href="#main-content" className="skip-link">Skip to main content</a>
       <TopBar
         health={health}
         manifest={manifest}
@@ -202,7 +203,7 @@ export function App() {
             apisConnected,
           }}
         />
-        <main className="workspace">
+        <main id="main-content" className="workspace" tabIndex={-1}>
           {activePage === 'overview' ? (
             <OverviewPage
               zones={zones}

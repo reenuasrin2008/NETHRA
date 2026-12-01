@@ -37,8 +37,8 @@ export function QueryTerminal({ inputRef, history, onSubmit }: Props) {
   }
 
   return (
-    <div className="term">
-      <div className="term-presets">
+    <section className="term" aria-label="Verified Operational Query Terminal">
+      <div className="term-presets" role="group" aria-label="Quick operational queries">
         <span className="dim" style={{ alignSelf: 'center', marginRight: 4 }}>QUICK QUERIES:</span>
         {PRESETS.map((p) => (
           <button key={p} type="button" onClick={() => void runQuery(p)} disabled={busy}>
@@ -47,14 +47,14 @@ export function QueryTerminal({ inputRef, history, onSubmit }: Props) {
         ))}
       </div>
 
-      <div className="term-out" data-testid="query-output">
+      <div className="term-out" data-testid="query-output" role="log" aria-live="polite" aria-relevant="additions">
         {history.length === 0 ? (
           <div className="dim">
             Enter an operational query below or click a quick test above. Every claim is checked against raw tool outputs by VerifierAgent.
           </div>
         ) : null}
         {history.map((item, idx) => (
-          <div key={idx} style={{ border: '1px solid #232B36', background: '#11161C', padding: 10, display: 'flex', flexDirection: 'column', gap: 4 }}>
+          <article key={idx} style={{ border: '1px solid #232B36', background: '#11161C', padding: 10, display: 'flex', flexDirection: 'column', gap: 4 }}>
             <div className="amber" style={{ fontWeight: 700 }}>&gt; {item.query}</div>
             <div className="dim">
               <strong>INTENT:</strong> {item.parsed_intent} | <strong>AGENTS:</strong> {(item.agents_invoked || []).join(', ')}
@@ -80,16 +80,18 @@ export function QueryTerminal({ inputRef, history, onSubmit }: Props) {
                 ? `[VERIFIED ${item.claims_verified}/${item.claims_total} | ${item.used_llm ? 'GEMINI PARAPHRASED' : 'DETERMINISTIC OFFLINE'}]`
                 : `[REFUSED ${item.claims_verified}/${item.claims_total}] ${item.reasons.join('; ')}`}
             </div>
-          </div>
+          </article>
         ))}
       </div>
 
-      <form className="term-form" onSubmit={handleForm}>
-        <span className="amber">&gt;</span>
+      <form className="term-form" onSubmit={handleForm} aria-label="Operational query form">
+        <label htmlFor="dra-query-input" className="amber" aria-label="Operational query prompt">&gt;</label>
         <input
+          id="dra-query-input"
           ref={inputRef}
           className="term-input"
           data-testid="query-input"
+          maxLength={500}
           value={text}
           onChange={(e) => setText(e.target.value)}
           placeholder="Ask about flood extent, blocked roads, sector priority, inventory, or test helicopter refusal..."
@@ -99,6 +101,6 @@ export function QueryTerminal({ inputRef, history, onSubmit }: Props) {
           {busy ? 'VERIFYING...' : 'EXECUTE'}
         </button>
       </form>
-    </div>
+    </section>
   );
 }

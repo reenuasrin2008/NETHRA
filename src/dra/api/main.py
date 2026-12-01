@@ -1,4 +1,4 @@
-"""Lean, modular FastAPI runtime for DRA-OPS (local uvicorn + Vercel serverless compatible)."""
+"""Security-hardened, modular FastAPI runtime for DRA-OPS."""
 
 from __future__ import annotations
 
@@ -31,6 +31,7 @@ from dra.common.schemas import (
 )
 
 logger = logging.getLogger(__name__)
+DEFAULT_SAFE_ORIGINS = ["http://127.0.0.1:8080", "http://localhost:8080", "http://127.0.0.1:5173", "http://localhost:5173"]
 
 
 def _read_json(path: Path, default: Any) -> Any:
@@ -44,7 +45,7 @@ def create_app(
     web_dist_dir: str | Path | None = None,
     resources_path: str | Path | None = None,
 ) -> FastAPI:
-    """Create and wire the FastAPI application with zero startup network calls."""
+    """Create and wire the FastAPI application with security headers and zero startup network calls."""
     art_dir = Path(artifacts_dir or os.getenv("DRA_ARTIFACTS_DIR", "artifacts"))
     dist_dir = Path(web_dist_dir or os.getenv("DRA_WEB_DIST_DIR", "web/dist"))
     toolkit = ArtifactToolkit(artifacts_dir=art_dir, resources_path=resources_path)
@@ -58,18 +59,28 @@ def create_app(
         on_agent_states=state.update_agent_states,
     )
 
-    app = FastAPI(title="DRA-OPS Intelligence Platform", version="0.3.0")
+    app = FastAPI(title="DRA-OPS Intelligence Platform", version="0.4.0")
 
-    allowed = os.getenv("ALLOWED_ORIGINS", "*")
-    if allowed:
-        origins = [o.strip() for o in allowed.split(",") if o.strip()]
-        app.add_middleware(
-            CORSMiddleware,
-            allow_origins=origins,
-            allow_credentials=True,
-            allow_methods=["*"],
-            allow_headers=["*"],
-        )
+    # Safe CORS policy: never combine wildcard "*" with allow_credentials=True
+    raw_origins = os.getenv("ALLOWED_ORIGINS", "").strip()
+    origins = [o.strip() for o in raw_origins.split(",") if o.strip()] if raw_origins else DEFAULT_SAFE_ORIGINS
+    allow_creds = "*" not in origins
+    app.add_middleware(
+        CORSMiddleware,
+        allow_origins=origins,
+        allow_credentials=allow_creds,
+        allow_methods=["GET", "POST", "OPTIONS"],
+        allow_headers=["Content-Type", "Accept", "Range"],
+    )
+
+    @app.middleware("http")
+    async def add_security_headers(request: Request, call_next: Any) -> Response:
+        response: Response = await call_next(request)
+        response.headers.setdefault("X-Content-Type-Options", "nosniff")
+        response.headers.setdefault("X-Frame-Options", "DENY")
+        response.headers.setdefault("Referrer-Policy", "strict-origin-when-cross-origin")
+        response.headers.setdefault("Permissions-Policy", "geolocation=(), camera=(), microphone=()")
+        return response
 
     @app.get("/api/health", response_model=HealthResponse, tags=["system"])
     def health() -> HealthResponse:
@@ -109,12 +120,22 @@ def create_app(
 
     @app.get("/api/tiles/{z}/{x}/{y}", tags=["geospatial"])
     def proxy_tile(z: int, x: int, y: int) -> Response:
-        """Server-side tile proxy ensuring MAPTILER_API_KEY is never exposed to frontend JS."""
+        """Validated server-side tile proxy ensuring MAPTILER_API_KEY never leaks to browser JS."""
+        if z < 0 or z > 20:
+            raise HTTPException(status_code=400, detail="Tile zoom z must be in [0, 20].")
+        max_tile = (1 << z) - 1
+        if x < 0 or x > max_tile or y < 0 or y > max_tile:
+            raise HTTPException(status_code=400, detail="Tile coordinates out of bounds for zoom level.")
+
         url = integrations.tile_upstream_url(z, x, y)
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "DRA-OPS/0.3"})
+            req = urllib.request.Request(url, headers={"User-Agent": "DRA-OPS/0.4"})
             with urllib.request.urlopen(req, timeout=8) as resp:
-                return Response(content=resp.read(), media_type=resp.headers.get("Content-Type", "image/png"))
+                return Response(
+                    content=resp.read(),
+                    media_type=resp.headers.get("Content-Type", "image/png"),
+                    headers={"Cache-Control": "public, max-age=3600"},
+                )
         except Exception as exc:
             logger.warning("Upstream tile fetch failed for %d/%d/%d: %s", z, x, y, exc)
             raise HTTPException(status_code=502, detail="Upstream map tile unavailable") from exc
@@ -357,11 +378,15 @@ def create_app(
         if assets_dir.exists():
             app.mount("/assets", StaticFiles(directory=str(assets_dir)), name="web-assets")
 
+        dist_root_resolved = dist_dir.resolve()
+
         @app.get("/{full_path:path}")
         def serve_spa(full_path: str) -> Response:
             if full_path.startswith("api/"):
                 raise HTTPException(status_code=404, detail="API route not found")
-            candidate = dist_dir / full_path
+            candidate = (dist_dir / full_path).resolve()
+            if not candidate.is_relative_to(dist_root_resolved):
+                raise HTTPException(status_code=403, detail="Forbidden path")
             if candidate.is_file():
                 return FileResponse(candidate)
             return FileResponse(dist_dir / "index.html")

@@ -149,7 +149,7 @@ export function VideoPanel({
         <div className="topbar-group">
           <span className="dim">FILTER:</span>
           {(['all', 'person', 'vehicle', 'building'] as const).map((c) => (
-            <button key={c} type="button" className={`toggle-btn ${classFilter === c ? 'active' : ''}`} onClick={() => setClassFilter(c)}>
+            <button key={c} type="button" className={`toggle-btn ${classFilter === c ? 'active' : ''}`} aria-pressed={classFilter === c} onClick={() => setClassFilter(c)}>
               {c.toUpperCase()}
             </button>
           ))}
@@ -175,7 +175,7 @@ export function VideoPanel({
               <tr
                 key={d.id}
                 className={selectedDetection?.id === d.id ? 'selected' : ''}
-                onClick={() => onSelectDetection(d)}
+                tabIndex={0} onClick={() => onSelectDetection(d)} onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); onSelectDetection(d); } }}
               >
                 <td>{d.id}</td>
                 <td className={d.class_name === 'person' ? 'ok' : d.class_name === 'vehicle' ? 'warn' : 'critical'}>

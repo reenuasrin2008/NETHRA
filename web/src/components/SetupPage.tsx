@@ -87,7 +87,7 @@ export function SetupPage({ integrations, onSave }: Props) {
               style={{ padding: '6px 8px' }}
             />
           </label>
-          {msg ? <div className="ok">{msg}</div> : null}
+          {msg ? <div className="ok" role="status" aria-live="polite">{msg}</div> : null}
           <div>
             <button type="submit" className="btn-primary" disabled={saving}>
               {saving ? 'VALIDATING...' : 'SAVE & VALIDATE CREDENTIALS'}

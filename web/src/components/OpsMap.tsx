@@ -249,7 +249,7 @@ export function OpsMap({
             <button
               key={key}
               type="button"
-              className={`toggle-btn ${layers[key] ? 'active' : ''}`}
+              className={`toggle-btn ${layers[key] ? 'active' : ''}`} aria-pressed={layers[key]}
               onClick={() => setLayers((prev) => ({ ...prev, [key]: !prev[key] }))}
             >
               {key.toUpperCase()}

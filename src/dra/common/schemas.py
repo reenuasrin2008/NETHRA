@@ -264,7 +264,7 @@ class VideoStatusResponse(DraModel):
 
 
 class ChatRequest(DraModel):
-    query: str = Field(min_length=1)
+    query: str = Field(min_length=1, max_length=500)
     run_id: str | None = None
 
 

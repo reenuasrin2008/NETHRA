@@ -1,9 +1,10 @@
-"""Coordinate frame rotations, ray-ground intersection, and NED-to-WGS84 conversion."""
+"""Coordinate frame rotations, ray-ground intersection, and cached NED-to-WGS84 conversion."""
 
 from __future__ import annotations
 
 import logging
 import math
+from functools import lru_cache
 from typing import Callable
 
 import numpy as np
@@ -40,10 +41,7 @@ def R_ned_body(yaw_deg: float, pitch_deg: float, roll_deg: float) -> np.ndarray:
 
 
 def R_body_gimbal(g_yaw_deg: float, g_pitch_deg: float, g_roll_deg: float) -> np.ndarray:
-    """Rotation matrix mapping gimbal frame -> body frame (yaw, pitch, roll in degrees).
-
-    Pitch = -90 deg points the gimbal optical axis straight down (+Down in NED).
-    """
+    """Rotation matrix mapping gimbal frame -> body frame (yaw, pitch, roll in degrees)."""
     return _rz(math.radians(g_yaw_deg)) @ _ry(math.radians(g_pitch_deg)) @ _rx(math.radians(g_roll_deg))
 
 
@@ -59,15 +57,24 @@ def R_gimbal_cam() -> np.ndarray:
     )
 
 
+@lru_cache(maxsize=64)
+def _get_aeqd_transformer(origin_lat_rounded: float, origin_lon_rounded: float) -> Transformer:
+    """Cache local Azimuthal Equidistant -> WGS84 pyproj transformers to avoid repeated PROJ init."""
+    aeqd_proj = (
+        f"+proj=aeqd +lat_0={origin_lat_rounded} +lon_0={origin_lon_rounded} "
+        "+datum=WGS84 +units=m +no_defs"
+    )
+    return Transformer.from_crs(aeqd_proj, "EPSG:4326", always_xy=True)
+
+
 def ned_to_wgs84(
     north_m: float,
     east_m: float,
     origin_lat: float,
     origin_lon: float,
 ) -> tuple[float, float]:
-    """Convert local NED offset (north_m, east_m) to WGS84 (lat, lon) via local AEQD projection."""
-    aeqd_proj = f"+proj=aeqd +lat_0={origin_lat} +lon_0={origin_lon} +datum=WGS84 +units=m +no_defs"
-    transformer = Transformer.from_crs(aeqd_proj, "EPSG:4326", always_xy=True)
+    """Convert local NED offset (north_m, east_m) to WGS84 (lat, lon) via cached local AEQD projection."""
+    transformer = _get_aeqd_transformer(round(origin_lat, 6), round(origin_lon, 6))
     lon, lat = transformer.transform(east_m, north_m)
     return float(lat), float(lon)
 
@@ -93,7 +100,6 @@ def intersect_ray_ground(
             raise AboveHorizonError(f"Non-positive ray distance t={t:.4f}.")
         return cam_pos_ned + t * d_ned, float(t)
 
-    # Iterative ray-marching against DEM elevation offset relative to UAV ground datum
     t = (h_agl - float(cam_pos_ned[2])) / float(d_ned[2])
     for _ in range(max_iters):
         pt = cam_pos_ned + t * d_ned

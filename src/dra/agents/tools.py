@@ -1,4 +1,4 @@
-"""Artifact-backed read-only toolkit with strict per-agent method scoping (zero GDAL/torch)."""
+"""Artifact-backed read-only toolkit with mtime JSON caching and strict per-agent scoping."""
 
 from __future__ import annotations
 
@@ -34,14 +34,8 @@ def normalize_resource(raw: str) -> str:
     return norm
 
 
-def _read_json(path: Path, default: Any) -> Any:
-    if not path.exists():
-        return copy.deepcopy(default)
-    return json.loads(path.read_text(encoding="utf-8"))
-
-
 class ScopedToolkit:
-    """Restricts each specialized agent to only its allowlisted tool methods."""
+    """Least-privilege proxy restricting each specialized agent to only its allowlisted tools."""
 
     def __init__(self, toolkit: "ArtifactToolkit", allowed: Iterable[str]) -> None:
         self._toolkit = toolkit
@@ -56,7 +50,7 @@ class ScopedToolkit:
 
 
 class ArtifactToolkit:
-    """Read-only data access layer over committed /artifacts and data/resources.json."""
+    """Read-only data access layer over committed /artifacts with mtime-aware caching."""
 
     def __init__(
         self,
@@ -70,23 +64,35 @@ class ArtifactToolkit:
             self.resources_path = self.artifacts_dir / "resources.json"
         else:
             self.resources_path = Path("data/resources.json")
-        self._graph_cache: Any = None
+        self._graph_cache: tuple[float, Any] | None = None
+        self._json_cache: dict[Path, tuple[float, Any]] = {}
+
+    def _read_json_cached(self, path: Path, default: Any) -> Any:
+        if not path.exists():
+            return copy.deepcopy(default)
+        mtime = path.stat().st_mtime
+        cached = self._json_cache.get(path)
+        if cached is not None and cached[0] == mtime:
+            return copy.deepcopy(cached[1])
+        data = json.loads(path.read_text(encoding="utf-8"))
+        self._json_cache[path] = (mtime, data)
+        return copy.deepcopy(data)
 
     def scoped(self, allowed: Iterable[str]) -> ScopedToolkit:
         return ScopedToolkit(self, allowed)
 
     def get_detections(self) -> list[dict[str, Any]]:
-        data = _read_json(self.artifacts_dir / "detections.json", [])
+        data = self._read_json_cached(self.artifacts_dir / "detections.json", [])
         return data if isinstance(data, list) else []
 
     def get_flood_mask(self) -> dict[str, Any]:
-        return _read_json(
+        return self._read_json_cached(
             self.artifacts_dir / "flood_mask.geojson",
             {"type": "FeatureCollection", "features": []},
         )
 
     def get_flood_stats(self) -> dict[str, Any]:
-        return _read_json(
+        return self._read_json_cached(
             self.artifacts_dir / "flood_stats.json",
             {
                 "iou": 0.0,
@@ -113,12 +119,14 @@ class ArtifactToolkit:
         ]
 
     def get_road_network(self) -> Any:
-        if self._graph_cache is not None:
-            return self._graph_cache.copy()
         graph_path = self.artifacts_dir / "road_graph.json"
         if graph_path.exists():
-            self._graph_cache = load_road_graph(graph_path)
-            return self._graph_cache.copy()
+            mtime = graph_path.stat().st_mtime
+            if self._graph_cache is not None and self._graph_cache[0] == mtime:
+                return self._graph_cache[1].copy()
+            graph = load_road_graph(graph_path)
+            self._graph_cache = (mtime, graph)
+            return graph.copy()
         from dra.geo.routing import _SimpleGraph
 
         return _SimpleGraph()
@@ -143,7 +151,10 @@ class ArtifactToolkit:
         return mapping.get(z["zone_id"], {})
 
     def get_resources(self) -> dict[str, Any]:
-        raw = _read_json(self.resources_path, {"metadata_source": "SYNTHETIC", "depots": [], "totals": {}})
+        raw = self._read_json_cached(
+            self.resources_path,
+            {"metadata_source": "SYNTHETIC", "depots": [], "totals": {}},
+        )
         totals: dict[str, int] = {}
         if isinstance(raw.get("totals"), dict) and raw["totals"]:
             totals = {str(k): int(v) for k, v in raw["totals"].items()}
@@ -158,7 +169,7 @@ class ArtifactToolkit:
         }
 
     def get_zones(self) -> list[dict[str, Any]]:
-        data = _read_json(self.artifacts_dir / "zones.json", [])
+        data = self._read_json_cached(self.artifacts_dir / "zones.json", [])
         return data if isinstance(data, list) else []
 
     def resolve_zone(self, query: str) -> dict[str, Any] | None:
@@ -176,7 +187,7 @@ class ArtifactToolkit:
         return None
 
     def get_run_id(self) -> str:
-        manifest = _read_json(self.artifacts_dir / "run_manifest.json", {})
+        manifest = self._read_json_cached(self.artifacts_dir / "run_manifest.json", {})
         return str(manifest.get("run_id") or "dra-local-run")
 
     def get_artifacts_hash(self) -> str:
